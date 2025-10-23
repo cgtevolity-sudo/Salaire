@@ -1,0 +1,2 @@
+# Salaire
+Infographie salaire
